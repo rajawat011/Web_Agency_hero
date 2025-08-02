@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    background-image: url("faded-office.webp");
+    background-size: cover;
+    height: 100vh;
+    padding: 10%;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #020202;
+}
+
+.heading {
+    width: 40%;
+    font-weight: bolder;
+}
+
+h1 {
+    font-size: 5rem;
+}
+p {
+    font-size: 2rem;
+    padding: 2rem 0;
+}
+span {
+    border-bottom: 5px solid #0ea5e9 ;
+}
+
+button{
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 1.5rem 4rem;
+    color: white;
+    background-color: #0ea5e9;
+    border: none;
+}
